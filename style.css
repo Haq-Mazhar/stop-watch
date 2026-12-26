@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1f2a44;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* stopwatch box */
+div {
+    background-color: white;
+    width: 100%;
+    max-width: 380px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#timer {
+    font-family: "Courier New", monospace;
+    font-size: 48px;
+    color: #1f2a44;
+    margin-bottom: 25px;
+}
+
+button {
+    width: 75px;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#start {
+    background-color: #2e8b57;
+}
+
+#store {
+    background-color: #2f6fd6;
+}
+
+#stop {
+    background-color: #d64545;
+}
+
+#clear {
+    background-color: #6b7280;
+}
+
+/* stored times */
+#list {
+    list-style: none;
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#list li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+}
